@@ -23,6 +23,7 @@ Our prototype provides:
 - An experimental health indicator.
 
 4. Technology Stack
+
 Technology| Purpose
 Python| Core programming
 NumPy| Numerical operations
@@ -72,7 +73,54 @@ Automated tests are a planned improvement.
 - The health indicator is not a validated transformer health assessment.
 - The prototype does not claim to predict actual transformer failures.
 
-9. Future Improvements
+9. Automated Testing Results
+
+The TransformerGuard AI anomaly detection model was tested using simulated transformer sensor readings to verify its ability to distinguish normal and abnormal operating conditions.
+
+Test Cases:
+Test Case| Temperature| Current| Vibration| Expected Output| Result
+Normal Reading| 65°C| 10 A| 2 mm/s| Normal (1)| PASS
+Abnormal Reading| 110°C| 25 A| 10 mm/s| Anomaly (-1)| PASS
+
+Test Summary
+- Normal sensor readings were correctly classified.
+- Extreme abnormal sensor readings were successfully detected.
+- Both automated test cases passed successfully.
+Testing Framework: Python and Scikit-learn Isolation Forest.
+Test File: "test_model.py"
+
+How to Run Tests:
+python test_model.py
+Testing Note: All tests were conducted using simulated sensor data. The results demonstrate basic anomaly detection functionality and do not establish real-world transformer fault prediction accuracy.
+
+10. Live Prototype
+
+Project: TransformerGuard AI
+Platform: Streamlit Community Cloud
+Public Prototype Link
+https://transformerguard-ai-kchbevf6a5mrfefxpvjsnq.streamlit.app/
+
+The prototype provides:
+
+- Interactive transformer monitoring dashboard.
+- Temperature, current and vibration visualizations.
+- Machine-learning-based anomaly detection.
+- AI alert monitoring.
+- Experimental transformer health indicator.
+
+Note: The current prototype operates using simulated sensor readings on a laptop. Physical transformer sensors are not connected.
+
+11. Team Details
+
+Team Name: VoltVision
+Team Size: 1
+Team Member:
+- Name: N. Reshmika
+- Role: Individual Developer
+- Contribution: Project development, Python programming, machine learning implementation, dashboard development, testing and documentation.
+- LinkedIn: https://www.linkedin.com/in/nadella-reshmika-90455b38a
+
+12. Future Improvements
 
 - Integration with real transformer sensors.
 - Live sensor data monitoring.
@@ -80,7 +128,7 @@ Automated tests are a planned improvement.
 - Historical data analysis.
 - Remote monitoring and notifications.
 
-10. AI Tools Used
+13. AI Tools Used
 
 In the product: Scikit-learn Isolation Forest for anomaly detection.
 During development: ChatGPT for coding assistance, debugging and project planning.
