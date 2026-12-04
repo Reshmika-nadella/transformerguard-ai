@@ -96,7 +96,7 @@ Project: TransformerGuard AI
 Platform: Streamlit Community Cloud
 Public Prototype Link
 
-https://transformerguard-ai-kchbevf6a5mrfefxpvjsnq.streamlit.app/
+https://transformerguard-ai-kchbevf6a5mrfexfpvjsnq.streamlit.app/
 
 The prototype provides:
 
