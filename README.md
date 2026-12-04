@@ -33,11 +33,11 @@ Plotly| Data visualization
 
 5. How It Works
 
-1. Generate simulated temperature, current, and vibration readings.
-2. Combine the readings into a sensor dataset.
-3. Apply the Isolation Forest algorithm.
-4. Identify statistically unusual readings.
-5. Display sensor trends and alerts on the dashboard.
+ Generate simulated temperature, current, and vibration readings.
+ Combine the readings into a sensor dataset.
+ Apply the Isolation Forest algorithm.
+ Identify statistically unusual readings.
+ Display sensor trends and alerts on the dashboard.
 
 6. How to Run the Project
 
@@ -46,13 +46,10 @@ git clone https://github.com/Reshmika-nadella/transformerguard-ai.git
 
 Open the project folder:
 cd transformerguard-ai
-
 Install dependencies:
 pip install numpy scikit-learn streamlit plotly
-
 Run the dashboard:
 python -m streamlit run dashboard.py
-
 Open the local URL displayed in the terminal.
 
 7. Testing
@@ -98,6 +95,7 @@ Testing Note: All tests were conducted using simulated sensor data. The results 
 Project: TransformerGuard AI
 Platform: Streamlit Community Cloud
 Public Prototype Link
+
 https://transformerguard-ai-kchbevf6a5mrfefxpvjsnq.streamlit.app/
 
 The prototype provides:
