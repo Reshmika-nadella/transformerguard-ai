@@ -134,7 +134,7 @@ During development: ChatGPT for coding assistance, debugging and project plannin
 System Architecture
 
 The following architecture illustrates the workflow of TransformerGuard AI, from simulated sensor data collection to AI-based anomaly detection and dashboard visualization.
-
+'''mermaid
 flowchart TD
 
     A["Simulated Sensor Data"] --> B["Python Data Processing"]
