@@ -131,6 +131,45 @@ Team Member:
 In the product: Scikit-learn Isolation Forest for anomaly detection.
 During development: ChatGPT for coding assistance, debugging and project planning.
 
+System Architecture
+
+The following architecture illustrates the workflow of TransformerGuard AI, from simulated sensor data collection to AI-based anomaly detection and dashboard visualization.
+
+flowchart TD
+
+    A["Simulated Sensor Data"] --> B["Python Data Processing"]
+
+    B --> C["Temperature"]
+    B --> D["Current"]
+    B --> E["Vibration"]
+
+    C --> F["Isolation Forest Model"]
+    D --> F
+    E --> F
+
+    F --> G{"Anomaly Detection"}
+
+    G -->|Normal +1| H["Normal Condition"]
+    G -->|Anomaly -1| I["Abnormal Condition Alert"]
+
+    H --> J["Streamlit Dashboard"]
+    I --> J
+
+    J --> K["Sensor Analytics"]
+    J --> L["AI Alerts"]
+    J --> M["Indicative Health Score"]
+    J --> N["Monitoring Overview"]
+
+Architecture Explanation:
+
+1. Simulated sensor readings are generated for temperature, current and vibration.
+2. Python processes the sensor readings.
+3. The Isolation Forest algorithm identifies unusual patterns.
+4. The model classifies readings as normal or anomalous.
+5. Streamlit displays sensor analytics, alerts and monitoring information.
+
+Note: The current prototype uses simulated sensor data. Physical sensors are not connected.
+
 ---
 
 VoltVision | TransformerGuard AI
