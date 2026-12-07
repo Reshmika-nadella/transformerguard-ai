@@ -130,6 +130,22 @@ Team Member:
 
 In the product: Scikit-learn Isolation Forest for anomaly detection.
 During development: ChatGPT for coding assistance, debugging and project planning.
+
+## Dashboard Screenshots
+
+### 1. Overview Dashboard
+![TransformerGuard AI Overview](images/overview.png)
+
+### 2. Sensor Analytics
+![Sensor Analytics](images/sensor-analytics.png)
+
+### 3. AI Alerts
+![AI Anomaly Detection Alerts](images/ai-alerts.png)
+
+### 4. About Project
+![About TransformerGuard AI](images/about-project.png)
+
+![TransformerGuard AI Architecture](images/architecture.png)
 ---
 
 VoltVision | TransformerGuard AI
