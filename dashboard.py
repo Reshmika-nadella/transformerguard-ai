@@ -2,6 +2,7 @@ import streamlit as st
 import numpy as np
 import plotly.graph_objects as go
 from sklearn.ensemble import IsolationForest
+from voice_alert import generate_voice_alert
 
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
@@ -77,6 +78,7 @@ with st.sidebar:
     st.success("Simulation Online")
     st.caption("Data source: Simulated sensors")
     st.caption("Model: Isolation Forest")
+    st.caption("Voice alerts: ElevenLabs AI")
 
 # ---------------- DATA ----------------
 np.random.seed(42)
@@ -265,6 +267,30 @@ elif page == "AI Alerts":
             f"Vibration: {vibration[index]:.2f} mm/s"
         )
 
+    st.divider()
+    st.markdown("### 🔊 AI VOICE ALERT")
+
+    if len(alerts) > 0:
+
+        if st.button("Generate Voice Alert", key="dashboard_voice"):
+
+            message = (
+                f"Warning! TransformerGuard AI has identified "
+                f"{len(alerts)} unusual sensor readings. "
+                "Please inspect the transformer temperature, "
+                "current and vibration readings."
+            )
+
+            with st.spinner("Generating AI voice alert..."):
+                audio_bytes = generate_voice_alert(message)
+
+            if audio_bytes:
+                st.success("Voice alert generated successfully!")
+                st.audio(audio_bytes, format="audio/mp3")
+
+    else:
+        st.success("No unusual readings detected.")
+
 # ---------------- ABOUT ----------------
 elif page == "About Project":
 
@@ -284,6 +310,9 @@ elif page == "About Project":
     An Isolation Forest machine learning model identifies
     unusual combinations of readings.
 
+    ElevenLabs AI voice alerts provide an audio warning
+    when unusual sensor readings are identified.
+
     Future development can include physical sensors,
     real-time monitoring and field validation.
     """)
@@ -291,3 +320,4 @@ elif page == "About Project":
     st.markdown("**Developed by: VoltVision**")
     st.markdown("**Project: TransformerGuard AI**")
     st.markdown("**Prototype: Laptop-based software demonstration**")
+    
