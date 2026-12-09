@@ -90,7 +90,19 @@ How to Run Tests:
 python test_model.py
 Testing Note: All tests were conducted using simulated sensor data. The results demonstrate basic anomaly detection functionality and do not establish real-world transformer fault prediction accuracy.
 
-10. Live Prototype
+10. ### ElevenLabs AI Voice Alerts
+
+TransformerGuard AI integrates ElevenLabs Text-to-Speech to generate audio warnings when unusual sensor readings are detected.
+
+Features:
+- AI-generated voice warnings.
+- Manual voice alert generation through the dashboard.
+- Audio playback of anomaly notifications.
+- API key securely configured using Streamlit Secrets.
+
+Note: Voice alerts are triggered manually by the user. Sensor readings are simulated in this prototype.
+
+11. Live Prototype
 
 Project: TransformerGuard AI
 Platform: Streamlit Community Cloud
@@ -108,7 +120,7 @@ The prototype provides:
 
 Note: The current prototype operates using simulated sensor readings on a laptop. Physical transformer sensors are not connected.
 
-11. Team Details
+12. Team Details
 
 Team Name: VoltVision
 Team Size: 1
@@ -118,7 +130,7 @@ Team Member:
 - Contribution: Project development, Python programming, machine learning implementation, dashboard development, testing and documentation.
 - LinkedIn: https://www.linkedin.com/in/nadella-reshmika-90455b38a
 
-12. Future Improvements
+13. Future Improvements
 
 - Integration with real transformer sensors.
 - Live sensor data monitoring.
@@ -126,7 +138,7 @@ Team Member:
 - Historical data analysis.
 - Remote monitoring and notifications.
 
-13. AI Tools Used
+14. AI Tools Used
 
 In the product: Scikit-learn Isolation Forest for anomaly detection.
 During development: ChatGPT for coding assistance, debugging and project planning.
